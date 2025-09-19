@@ -1,0 +1,324 @@
+The distance between N and P is 50 m and that between Q and R is 40m. Q is to the west of R, which is to the east of N at a distance of 70m. P is to the west or northwest or north of Q.
+
+If Q is to the south of P, what is the distance between P and Q?
+
+*
+1/1
+A. 40 m
+ 
+B. 35 m
+C. 80 m
+D. 20 m
+E. None of these
+ 
+The distance between N and P is 50m and that between Q and R is 40m. Q is to the west of R, which is to the east of N at a distance of 70m. P is to the west or northwest or north of Q.
+
+In which direction is R with respect to P?
+
+*
+0/1
+A. North
+B. East
+C. Southeast
+ 
+D. Either 2 or 3
+E. None of these
+Correct answer
+D. Either 2 or 3
+ 
+P is 9 m to the south of K. K is 5 m to the east of H. H is 4 m to the north of B. L is 3 m west of B. D is 7 m south of L. G is 8 m east of D.
+
+If point Z is 5 m to the west of point P, then what is the distance between B and Z?
+
+*
+1/1
+8 m
+9 m
+5 m
+ 
+2 m
+6 m
+ 
+P is 9 m to the south of K. K is 5 m to the east of H. H is 4 m to the north of B. L is 3 m west of B. D is 7 m south of L. G is 8 m east of D.
+
+How far and in which direction is point K from Point G?
+
+*
+1/1
+A. 11 m to the south
+B. 7 m to the north
+C. 11 m to the north
+ 
+D. 7 m to the south
+E. 11 m to the west
+ 
+The door of B’s house faces east. From the back side of his house, B walks straight 50 m. Again he walks 25m after turning to his left, then he turns to his right and walks 50m. Finally he turns towards north and walks 25m and stops.
+
+What is the distance between the starting and the end point?
+
+*
+0/1
+A. 80 m
+B. 100 m
+C. 150 m
+D. 120 m
+E. None of these
+ 
+Correct answer
+B. 100 m
+ 
+The door of B’s house faces east. From the back side of his house, B walks straight 50 m. Again he walks 25m after turning to his left, then he turns to his right and walks 50m. Finally he turns towards north and walks 25m and stops.
+
+Which directions does B stand in at the end with respect to his house?
+
+*
+0/1
+A. North
+ 
+B. South
+C. West
+D. East
+E. None of these
+Correct answer
+C. West
+ 
+Point N is 15 m to the north of P and W is 20m to the east of point P, which is to the north S. R is to the west of P and 15m to the north of Q, which is 18m to the west of S.
+What is the distance between point N and point S?
+
+*
+1/1
+A. 25 m
+B. 30 m
+ 
+C. 40 m
+D. 20 m
+E. None of these
+ 
+Point N is 15 m to the north of P and W is 20m to the east of point P, which is to the north S. R is to the west of P and 15m to the north of Q, which is 18m to the west of S.
+
+Point W is in which direction with respect to point Q?
+
+*
+1/1
+A. Northeast
+ 
+B. Southeast
+C. North
+D. West
+E. None of these
+ 
+P is to the North of Q and S is to the east of P, who is to the south of W. T is to the west of P.
+
+W is in which direction with respect to T?
+
+*
+1/1
+A. North
+B. Northeast
+ 
+C. Southwest
+D. West
+E. None of these
+ 
+P is to the North of Q and S is to the east of P, who is to the south of W. T is to the west of P.
+
+Who among the following is towards south of W and north of Q?
+
+*
+1/1
+A. P
+ 
+B. T
+C. S
+D. Q
+E. None of these
+ 
+Directions: Read the given information carefully and answer the questions given beside.
+
+P + Q states that P is 2 m East Of Q
+
+P ^ Q states that P is 2 m South Of Q
+
+P & Q states that P is 4 m East Of Q
+
+P - Q states that P is 2 m West Of Q
+
+P / Q states that P is 2 m North Of Q
+
+Read the following information carefully and answer the questions beside
+
+ 
+
+A – B ^ C & D + E, F + B
+
+F is in which direction with respect to E?
+
+*
+1/1
+A. North
+B. South
+C. North West
+D. South East
+ 
+E. South
+ 
+Directions: Read the given information carefully and answer the questions given beside.
+
+P + Q states that P is 2 m East Of Q
+
+P ^ Q states that P is 2 m South Of Q
+
+P & Q states that P is 4 m East Of Q
+
+P - Q states that P is 2 m West Of Q
+
+P / Q states that P is 2 m North Of Q
+
+ 
+
+Read the following information carefully and answer the questions beside
+
+A – B ^ C & D + E, F + B
+
+What is the shortest distance between D and B?
+
+*
+1/1
+A. 2 √ 5 m
+ 
+B. 4 √ 5 m
+C. 3 √ 6 m
+D. 13 m
+E. None of the above
+ 
+Directions: Read the given information carefully and answer the questions given beside.
+
+P + Q states that P is 2 m East Of Q
+
+P ^ Q states that P is 2 m South Of Q
+
+P & Q states that P is 4 m East Of Q
+
+P - Q states that P is 2 m West Of Q
+
+P / Q states that P is 2 m North Of Q
+
+Read the following information carefully and answer the questions beside
+
+A – B ^ C & D + E, F + B
+
+A point G is drawn from point F towards 2 m north of F. Then C is in what direction and what distance from G?
+
+*
+1/1
+A. 2 m North
+B. 2m South
+C. 4 m East
+D. 2 m West
+ 
+E. None of these
+ 
+Directions: Read the given information carefully and answer the questions given beside.
+
+P + Q states that P is 2 m East Of Q
+
+P ^ Q states that P is 2 m South Of Q
+
+P & Q states that P is 4 m East Of Q
+
+P - Q states that P is 2 m West Of Q
+
+P / Q states that P is 2 m North Of Q
+
+Read the following information carefully and answer the questions beside
+
+U & V ^ W- X / Y & Z
+
+What is the area of the square formed by the points V, Y, X and W?
+
+*
+1/1
+A. 4 m
+ 
+B. 8 m
+C. 2 m
+D. 5 m
+E. None of these
+ 
+Directions: Read the given information carefully and answer the questions given beside.
+
+P + Q states that P is 2 m East Of Q
+
+P ^ Q states that P is 2 m South Of Q
+
+P & Q states that P is 4 m East Of Q
+
+P - Q states that P is 2 m West Of Q
+
+P / Q states that P is 2 m North Of Q
+
+Read the following information carefully and answer the questions beside
+
+U & V ^ W- X / Y & Z
+
+What is the direction of W with respect to U ?
+
+*
+1/1
+A. South east
+B. South east
+C. North east
+D. North west
+ 
+E. None of the above
+ 
+Rahul put his timepiece on the table in such a way that at 6 P.M. hour hand points to North. In which direction the minute hand will point at 9.15 P.M. ?
+*
+0/1
+A. South-East
+ 
+B. South
+C. North
+D. West
+Correct answer
+D. West
+ 
+One evening before sunset Rekha and Hema were talking to each other face to face. If Hema's shadow was exactly to the right of Hema, which direction was Rekha facing?
+*
+0/1
+A. North
+ 
+B. South
+C. East
+D. Data is inadequate
+Correct answer
+B. South
+ 
+Y is in the East of X which is in the North of Z. If P is in the South of Z, then in which direction of P, is Y?
+*
+0/1
+A. North-East
+B. South
+ 
+C. South-East
+D. None of these
+Correct answer
+A. North-East
+ 
+A man is facing north. He turns 45 degree in the clockwise direction and then another 180 degree in the same direction and then 45 degree in the anticlockwise direction. Find which direction he is facing now ?
+*
+1/1
+A. North
+B. East
+C. West
+D. South
+ 
+ 
+A child is looking for his father. He went 90 meters in the east before turning to his right. He went 20 meters before turning to is right again to look for his father at his uncle's place 30 meters from this point. His father was not there. From there, he went 100 meters to his north before meeting his father in a street. How far did the son meet his father from starting point ?
+*
+1/1
+A. 80 m
+B. 90 m
+C. 100 m
+ 
+D. 110 m
